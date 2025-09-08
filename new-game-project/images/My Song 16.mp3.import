@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0pk5r7dbg63n"
+path="res://.godot/imported/My Song 16.mp3-01da7eaad5c952ca8dd3e2d5b5d82898.mp3str"
+
+[deps]
+
+source_file="res://images/My Song 16.mp3"
+dest_files=["res://.godot/imported/My Song 16.mp3-01da7eaad5c952ca8dd3e2d5b5d82898.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

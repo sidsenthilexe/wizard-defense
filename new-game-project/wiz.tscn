@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3 uid="uid://cu5p87dbskevk"]
+
+[ext_resource type="Script" uid="uid://t3w2o0h60ilv" path="res://wiz.gd" id="1_4kphx"]
+[ext_resource type="Texture2D" uid="uid://b58nffn8hdeh2" path="res://art/red_def.png" id="1_py4oy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tqn8e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_py4oy")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"place1",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"place2",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4kphx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_tqn8e")
